@@ -223,7 +223,7 @@ server.registerTool(
       "Check whether AI answers name and cite a brand for the questions its buyers ask. Give brand_name, brand_domain, and questions (for example \"best crm for small business\"). Each question is asked samples times (default 3) on each engine: google_ai_overview needs no key; openai (ChatGPT), anthropic (Claude), perplexity, and gemini run on the caller's own API keys, which this server reads from its environment (OPENAI_API_KEY, ANTHROPIC_API_KEY, PERPLEXITY_API_KEY, GEMINI_API_KEY). Returns one sample row per answer (brand_named, brand_cited, first_mention_rank, competitors_named, cited_domains, answer_excerpt), one question_summary row per question and engine (brand_named_rate, brand_cited_rate with a 95 percent range, top_cited_domains, competitor rates), and one free brand_summary row per engine. Bad input returns one free row whose error_reason starts with input_invalid. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN; Apify charges per Google sample, per engine sample, and per question rates row.",
     annotations: {
       title: "Track brand visibility in AI answers",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: false,
       openWorldHint: true,
