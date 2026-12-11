@@ -22,7 +22,7 @@ An MCP server for the Mamba Labs AI Answer Visibility Tracker actor on Apify. Gi
 ## What it does
 
 - **Sample rows**: one row per answer, with `brand_named`, `brand_cited`, `first_mention_rank`, `competitors_named`, `competitors_cited`, `cited_domains`, and an answer excerpt.
-- **Rates rows**: one `question_summary` row per question and engine, with `brand_named_rate`, `brand_cited_rate`, a 95 percent range for the named rate, the top cited domains, and each competitor's rates. One free `brand_summary` row per engine covers all questions.
+- **Rates rows**: one `question_summary` row per question and engine, with `brand_named_rate`, `brand_cited_rate`, a 95 percent range for the named rate, the top cited domains, each competitor's rates, `share_of_voice`, and the `top_competitor` with its named rate. One free `brand_summary` row per engine covers all questions.
 - **Google AI Overviews with no key**: `shown`, `not_shown` (no overview on the page), or `deferred` (Google writes the overview live and loads it after the page; free and left out of the rates).
 
 Bad input returns one free row whose `error_reason` starts with `input_invalid:`.
