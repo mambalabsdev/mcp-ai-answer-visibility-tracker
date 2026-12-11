@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs AI Answer Visibility Tracker actor on Apify. Give it a brand and the questions its buyers ask. Each question is asked several times on Google AI Overviews and, on your own API keys, on ChatGPT, Claude, Perplexity, and Gemini, and every answer is checked for the brand.
 
+![AI Answer Visibility Tracker output sample](docs/screenshots/ai-answer-visibility-tracker.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
