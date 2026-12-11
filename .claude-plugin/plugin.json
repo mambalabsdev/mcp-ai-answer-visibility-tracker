@@ -1,7 +1,7 @@
 {
   "name": "mamba-ai-answer-visibility-tracker",
   "displayName": "AI Answer Visibility Tracker",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for AI Answer Visibility Tracker. Check whether Google AI Overviews, ChatGPT, Claude, Perplexity, and Gemini name and cite a brand for the questions buyers ask: sample rows, named and cited rates per question, competitor rates, cited sources. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -36,7 +36,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-ai-answer-visibility-tracker@1.0.2"
+        "@mambalabsdev/mcp-ai-answer-visibility-tracker@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
